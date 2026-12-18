@@ -61,3 +61,35 @@ function handleContactSubmit(event) {
   successBox.classList.remove('hidden');
   event.target.reset();
 }
+
+
+
+
+  function updateDateTime() {
+        const now = new Date();
+        const dateEl = document.getElementById("currentDate");
+        const timeEl = document.getElementById("currentTime");
+        const yearEl = document.getElementById("year");
+
+        if (dateEl) {
+            dateEl.textContent = now.toLocaleDateString("en-US", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+        }
+
+        if (timeEl) {
+            timeEl.textContent = now.toLocaleTimeString("en-US");
+        }
+
+        if (yearEl) {
+            yearEl.textContent = now.getFullYear();
+        }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+        updateDateTime();
+        setInterval(updateDateTime, 1000);
+    });
