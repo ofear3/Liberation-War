@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Liberation War Archive</title>
+  <meta name="description" content="Online archive preserving historical documents, interviews, and photographs of the Liberation War of Bangladesh.">
+  <meta name="keywords" content="Liberation War, Bangladesh, 1971, Archive, History, Documents, Interviews, Photographs">
+  <meta name="author" content="Liberation War Archive">
+
+  <!-- Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Liberation War Archive",
+    "description": "Digital archive dedicated to preserving the history and memories of the Liberation War of Bangladesh."
+  }
+  </script>
+
+  <!-- DaisyUI and Tailwind CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+  <!-- Navbar using DaisyUI built-in classes -->
+  <header class="bg-emerald-950 text-white sticky top-0 z-50 shadow-md">
+    <div class="navbar max-w-6xl mx-auto px-4">
+      <div class="navbar-start">
+        <!-- Mobile Dropdown Menu (DaisyUI built-in, no JS needed) -->
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-emerald-900 rounded-box z-50 mt-3 w-52 p-2 shadow">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="documents.html">Documents</a></li>
+            <li><a href="interviews.html">Interviews</a></li>
+            <li><a href="gallery.html">Photographs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-xl font-bold tracking-wide">Liberation War Archive</a>
+      </div>
+
+      <!-- Desktop Menu -->
+      <nav class="navbar-end hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium">
+          <li><a href="index.html" class="hover:text-red-300">Home</a></li>
+          <li><a href="documents.html" class="hover:text-red-300">Documents</a></li>
+          <li><a href="interviews.html" class="hover:text-red-300">Interviews</a></li>
+          <li><a href="gallery.html" class="hover:text-red-300">Photographs</a></li>
+          <li><a href="contact.html" class="hover:text-red-300">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero min-h-[420px] bg-stone-900 text-white" style="background-image: linear-gradient(rgba(6, 40, 28, 0.85), rgba(6, 40, 28, 0.85)), url('https://placehold.co/1400x600/064e3b/ffffff?text=1971+Archive');">
+    <div class="hero-content text-center py-16">
+      <div class="max-w-2xl">
+        <p class="uppercase tracking-widest text-sm text-red-400 font-semibold mb-2">Historical Preservation</p>
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Liberation War Archive of Bangladesh</h1>
+        <p class="mb-6 text-gray-200 leading-relaxed">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+        </p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="documents.html" class="btn bg-red-700 hover:bg-red-800 text-white border-none">Explore Documents</a>
+          <a href="contact.html" class="btn btn-outline text-white hover:bg-white hover:text-emerald-950">Contribute Material</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl mx-auto px-4 py-12 space-y-14">
+
+    <!-- Introduction Section -->
+    <section class="text-center max-w-3xl mx-auto">
+      <h2 class="text-3xl font-bold text-emerald-950 mb-4">About the Archive</h2>
+      <p class="text-gray-700 leading-relaxed">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+      </p>
+    </section>
+
+    <!-- Featured Sections -->
+    <section>
+      <h2 class="text-2xl font-bold text-emerald-950 mb-6 border-l-4 border-red-700 pl-3">Featured Collections</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- Card 1: Documents -->
+        <div class="card bg-base-100 shadow-md border border-base-200">
+          <figure>
+            <img src="https://placehold.co/600x360/e7e5e4/1c1917?text=Documents" alt="Historical Documents" class="w-full h-48 object-cover">
+          </figure>
+          <div class="card-body">
+            <span class="badge badge-outline text-emerald-900">Catalog</span>
+            <h3 class="card-title text-emerald-950">Historical Documents</h3>
+            <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt.</p>
+            <div class="card-actions justify-end mt-2">
+              <a href="documents.html" class="btn btn-sm bg-emerald-900 hover:bg-emerald-950 text-white">View Documents</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Interviews -->
+        <div class="card bg-base-100 shadow-md border border-base-200">
+          <figure>
+            <img src="https://placehold.co/600x360/e7e5e4/1c1917?text=Interviews" alt="Recorded Interviews" class="w-full h-48 object-cover">
+          </figure>
+          <div class="card-body">
+            <span class="badge badge-outline text-red-800">Testimonies</span>
+            <h3 class="card-title text-emerald-950">Recorded Interviews</h3>
+            <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam.</p>
+            <div class="card-actions justify-end mt-2">
+              <a href="interviews.html" class="btn btn-sm bg-emerald-900 hover:bg-emerald-950 text-white">Listen &amp; Watch</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Photographs -->
+        <div class="card bg-base-100 shadow-md border border-base-200">
+          <figure>
+            <img src="https://placehold.co/600x360/e7e5e4/1c1917?text=Photographs" alt="Photo Gallery" class="w-full h-48 object-cover">
+          </figure>
+          <div class="card-body">
+            <span class="badge badge-outline text-emerald-900">Gallery</span>
+            <h3 class="card-title text-emerald-950">Photograph Gallery</h3>
+            <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quis nostrud exercitation.</p>
+            <div class="card-actions justify-end mt-2">
+              <a href="gallery.html" class="btn btn-sm bg-emerald-900 hover:bg-emerald-950 text-white">Open Gallery</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-emerald-950 text-gray-200 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div>
+        <h3 class="font-bold text-lg text-white mb-2">Liberation War Archive</h3>
+        <p class="text-sm text-gray-300">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg text-white mb-2">Quick Links</h3>
+        <ul class="space-y-1 text-sm">
+          <li><a href="documents.html" class="hover:underline">Historical Documents</a></li>
+          <li><a href="interviews.html" class="hover:underline">Recorded Interviews</a></li>
+          <li><a href="gallery.html" class="hover:underline">Photo Gallery</a></li>
+          <li><a href="contact.html" class="hover:underline">Submit Materials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg text-white mb-2">Archive Office</h3>
+        <p class="text-sm text-gray-300">Dhaka, Bangladesh</p>
+        <p class="text-sm text-gray-300">Email: archive@example.org</p>
+        <p class="text-sm text-gray-300">Phone: +880 1700-000000</p>
+      </div>
+    </div>
+    <div class="border-t border-emerald-900 py-4 text-center text-xs text-gray-400">
+      <p>Copyright 2026 Liberation War Archive. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

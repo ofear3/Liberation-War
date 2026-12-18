@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interviews | Liberation War Archive</title>
+  <meta name="description" content="Online archive preserving historical documents, interviews, and photographs of the Liberation War of Bangladesh.">
+  <meta name="keywords" content="Liberation War, Bangladesh, 1971, Archive, History, Documents, Interviews, Photographs">
+  <meta name="author" content="Liberation War Archive">
+
+  <!-- Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Liberation War Archive",
+    "description": "Digital archive dedicated to preserving the history and memories of the Liberation War of Bangladesh."
+  }
+  </script>
+
+  <!-- DaisyUI and Tailwind CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+  <!-- Navbar using DaisyUI built-in classes -->
+  <header class="bg-emerald-950 text-white sticky top-0 z-50 shadow-md">
+    <div class="navbar max-w-6xl mx-auto px-4">
+      <div class="navbar-start">
+        <!-- Mobile Dropdown Menu (DaisyUI built-in, no JS needed) -->
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-emerald-900 rounded-box z-50 mt-3 w-52 p-2 shadow">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="documents.html">Documents</a></li>
+            <li><a href="interviews.html">Interviews</a></li>
+            <li><a href="gallery.html">Photographs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-xl font-bold tracking-wide">Liberation War Archive</a>
+      </div>
+
+      <!-- Desktop Menu -->
+      <nav class="navbar-end hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium">
+          <li><a href="index.html" class="hover:text-red-300">Home</a></li>
+          <li><a href="documents.html" class="hover:text-red-300">Documents</a></li>
+          <li><a href="interviews.html" class="hover:text-red-300">Interviews</a></li>
+          <li><a href="gallery.html" class="hover:text-red-300">Photographs</a></li>
+          <li><a href="contact.html" class="hover:text-red-300">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-12 flex-grow">
+    <div class="mb-8">
+      <h1 class="text-3xl font-bold text-emerald-950 mb-2">Recorded Interviews</h1>
+      <p class="text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Personal testimonies from witnesses and participants.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <!-- Interview 1 -->
+      <article class="card bg-base-100 shadow border border-base-200">
+        <div class="card-body">
+          <div class="flex items-center gap-4 mb-2">
+            <img src="https://placehold.co/100x100/064e3b/ffffff?text=Person+1" alt="Interviewee One" class="w-16 h-16 rounded-full object-cover">
+            <div>
+              <h2 class="card-title text-emerald-950">Interviewee Name One</h2>
+              <p class="text-xs text-gray-500">Recorded: 2024 | Role: Witness</p>
+            </div>
+          </div>
+          <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+          <!-- Native HTML5 Audio Player -->
+          <audio controls class="w-full mt-4">
+            <source src="#" type="audio/mpeg">
+            Your browser does not support the audio element.
+          </audio>
+
+          <div class="card-actions justify-end mt-4">
+            <button class="btn btn-sm bg-emerald-900 hover:bg-emerald-950 text-white" onclick="interview_modal_1.showModal()">Read Full Bio</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Interview 2 -->
+      <article class="card bg-base-100 shadow border border-base-200">
+        <div class="card-body">
+          <div class="flex items-center gap-4 mb-2">
+            <img src="https://placehold.co/100x100/7f1d1d/ffffff?text=Person+2" alt="Interviewee Two" class="w-16 h-16 rounded-full object-cover">
+            <div>
+              <h2 class="card-title text-emerald-950">Interviewee Name Two</h2>
+              <p class="text-xs text-gray-500">Recorded: 2025 | Role: Contributor</p>
+            </div>
+          </div>
+          <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+
+          <!-- Native HTML5 Audio Player -->
+          <audio controls class="w-full mt-4">
+            <source src="#" type="audio/mpeg">
+            Your browser does not support the audio element.
+          </audio>
+
+          <div class="card-actions justify-end mt-4">
+            <button class="btn btn-sm bg-emerald-900 hover:bg-emerald-950 text-white" onclick="interview_modal_2.showModal()">Read Full Bio</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Built-in DaisyUI Modal 1 -->
+    <dialog id="interview_modal_1" class="modal">
+      <div class="modal-box">
+        <h3 class="font-bold text-lg text-emerald-950">Interviewee Name One</h3>
+        <p class="py-4 text-sm text-gray-700">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Duis aute irure dolor in reprehenderit.</p>
+        <div class="modal-action">
+          <form method="dialog">
+            <button class="btn btn-sm">Close</button>
+          </form>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Built-in DaisyUI Modal 2 -->
+    <dialog id="interview_modal_2" class="modal">
+      <div class="modal-box">
+        <h3 class="font-bold text-lg text-emerald-950">Interviewee Name Two</h3>
+        <p class="py-4 text-sm text-gray-700">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <div class="modal-action">
+          <form method="dialog">
+            <button class="btn btn-sm">Close</button>
+          </form>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-emerald-950 text-gray-200 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div>
+        <h3 class="font-bold text-lg text-white mb-2">Liberation War Archive</h3>
+        <p class="text-sm text-gray-300">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg text-white mb-2">Quick Links</h3>
+        <ul class="space-y-1 text-sm">
+          <li><a href="documents.html" class="hover:underline">Historical Documents</a></li>
+          <li><a href="interviews.html" class="hover:underline">Recorded Interviews</a></li>
+          <li><a href="gallery.html" class="hover:underline">Photo Gallery</a></li>
+          <li><a href="contact.html" class="hover:underline">Submit Materials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg text-white mb-2">Archive Office</h3>
+        <p class="text-sm text-gray-300">Dhaka, Bangladesh</p>
+        <p class="text-sm text-gray-300">Email: archive@example.org</p>
+        <p class="text-sm text-gray-300">Phone: +880 1700-000000</p>
+      </div>
+    </div>
+    <div class="border-t border-emerald-900 py-4 text-center text-xs text-gray-400">
+      <p>Copyright 2026 Liberation War Archive. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

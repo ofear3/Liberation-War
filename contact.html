@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Liberation War Archive</title>
+  <meta name="description" content="Online archive preserving historical documents, interviews, and photographs of the Liberation War of Bangladesh.">
+  <meta name="keywords" content="Liberation War, Bangladesh, 1971, Archive, History, Documents, Interviews, Photographs">
+  <meta name="author" content="Liberation War Archive">
+
+  <!-- Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Liberation War Archive",
+    "description": "Digital archive dedicated to preserving the history and memories of the Liberation War of Bangladesh."
+  }
+  </script>
+
+  <!-- DaisyUI and Tailwind CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+  <!-- Navbar using DaisyUI built-in classes -->
+  <header class="bg-emerald-950 text-white sticky top-0 z-50 shadow-md">
+    <div class="navbar max-w-6xl mx-auto px-4">
+      <div class="navbar-start">
+        <!-- Mobile Dropdown Menu (DaisyUI built-in, no JS needed) -->
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-emerald-900 rounded-box z-50 mt-3 w-52 p-2 shadow">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="documents.html">Documents</a></li>
+            <li><a href="interviews.html">Interviews</a></li>
+            <li><a href="gallery.html">Photographs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-xl font-bold tracking-wide">Liberation War Archive</a>
+      </div>
+
+      <!-- Desktop Menu -->
+      <nav class="navbar-end hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium">
+          <li><a href="index.html" class="hover:text-red-300">Home</a></li>
+          <li><a href="documents.html" class="hover:text-red-300">Documents</a></li>
+          <li><a href="interviews.html" class="hover:text-red-300">Interviews</a></li>
+          <li><a href="gallery.html" class="hover:text-red-300">Photographs</a></li>
+          <li><a href="contact.html" class="hover:text-red-300">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-12 flex-grow">
+    <div class="mb-8">
+      <h1 class="text-3xl font-bold text-emerald-950 mb-2">Contact &amp; Contribute</h1>
+      <p class="text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Send inquiries or upload documents and photographs.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- Contact Form -->
+      <div class="md:col-span-2 card bg-base-100 shadow border border-base-200">
+        <form id="contactForm" onsubmit="handleContactSubmit(event)" class="card-body space-y-4">
+          <div class="form-control">
+            <label class="label" for="name"><span class="label-text font-medium">Full Name</span></label>
+            <input type="text" id="name" placeholder="Enter your name" class="input input-bordered w-full" required>
+          </div>
+
+          <div class="form-control">
+            <label class="label" for="email"><span class="label-text font-medium">Email Address</span></label>
+            <input type="email" id="email" placeholder="you@example.com" class="input input-bordered w-full" required>
+          </div>
+
+          <div class="form-control">
+            <label class="label" for="subject"><span class="label-text font-medium">Subject</span></label>
+            <input type="text" id="subject" placeholder="Inquiry or material contribution" class="input input-bordered w-full" required>
+          </div>
+
+          <div class="form-control">
+            <label class="label" for="message"><span class="label-text font-medium">Message</span></label>
+            <textarea id="message" rows="4" placeholder="Write your message here" class="textarea textarea-bordered w-full" required></textarea>
+          </div>
+
+          <div class="form-control">
+            <label class="label" for="attachment"><span class="label-text font-medium">Upload Document or Photograph (Optional)</span></label>
+            <input type="file" id="attachment" class="file-input file-input-bordered w-full" accept=".pdf,.jpg,.jpeg,.png">
+          </div>
+
+          <div class="card-actions justify-end pt-2">
+            <button type="submit" class="btn bg-emerald-900 hover:bg-emerald-950 text-white">Submit Message</button>
+          </div>
+
+          <!-- Success Alert (hidden by default) -->
+          <div id="formSuccess" class="alert alert-success hidden mt-3">
+            <span>Thank you. Your message has been received.</span>
+          </div>
+        </form>
+      </div>
+
+      <!-- Admin Contact Info -->
+      <aside class="card bg-base-200 p-6 h-fit">
+        <h2 class="text-xl font-bold text-emerald-950 mb-4">Archive Administrators</h2>
+        <div class="space-y-3 text-sm text-gray-700">
+          <p><strong>Address:</strong><br>Dhaka, Bangladesh</p>
+          <p><strong>Email:</strong><br>archive@example.org</p>
+          <p><strong>Phone:</strong><br>+880 1700-000000</p>
+          <p><strong>Office Hours:</strong><br>Sunday - Thursday, 9:00 AM - 5:00 PM</p>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-emerald-950 text-gray-200 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div>
+        <h3 class="font-bold text-lg text-white mb-2">Liberation War Archive</h3>
+        <p class="text-sm text-gray-300">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg text-white mb-2">Quick Links</h3>
+        <ul class="space-y-1 text-sm">
+          <li><a href="documents.html" class="hover:underline">Historical Documents</a></li>
+          <li><a href="interviews.html" class="hover:underline">Recorded Interviews</a></li>
+          <li><a href="gallery.html" class="hover:underline">Photo Gallery</a></li>
+          <li><a href="contact.html" class="hover:underline">Submit Materials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg text-white mb-2">Archive Office</h3>
+        <p class="text-sm text-gray-300">Dhaka, Bangladesh</p>
+        <p class="text-sm text-gray-300">Email: archive@example.org</p>
+        <p class="text-sm text-gray-300">Phone: +880 1700-000000</p>
+      </div>
+    </div>
+    <div class="border-t border-emerald-900 py-4 text-center text-xs text-gray-400">
+      <p>Copyright 2026 Liberation War Archive. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

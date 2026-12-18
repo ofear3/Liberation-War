@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photographs | Liberation War Archive</title>
+  <meta name="description" content="Online archive preserving historical documents, interviews, and photographs of the Liberation War of Bangladesh.">
+  <meta name="keywords" content="Liberation War, Bangladesh, 1971, Archive, History, Documents, Interviews, Photographs">
+  <meta name="author" content="Liberation War Archive">
+
+  <!-- Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Liberation War Archive",
+    "description": "Digital archive dedicated to preserving the history and memories of the Liberation War of Bangladesh."
+  }
+  </script>
+
+  <!-- DaisyUI and Tailwind CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+  <!-- Navbar using DaisyUI built-in classes -->
+  <header class="bg-emerald-950 text-white sticky top-0 z-50 shadow-md">
+    <div class="navbar max-w-6xl mx-auto px-4">
+      <div class="navbar-start">
+        <!-- Mobile Dropdown Menu (DaisyUI built-in, no JS needed) -->
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-emerald-900 rounded-box z-50 mt-3 w-52 p-2 shadow">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="documents.html">Documents</a></li>
+            <li><a href="interviews.html">Interviews</a></li>
+            <li><a href="gallery.html">Photographs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-xl font-bold tracking-wide">Liberation War Archive</a>
+      </div>
+
+      <!-- Desktop Menu -->
+      <nav class="navbar-end hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium">
+          <li><a href="index.html" class="hover:text-red-300">Home</a></li>
+          <li><a href="documents.html" class="hover:text-red-300">Documents</a></li>
+          <li><a href="interviews.html" class="hover:text-red-300">Interviews</a></li>
+          <li><a href="gallery.html" class="hover:text-red-300">Photographs</a></li>
+          <li><a href="contact.html" class="hover:text-red-300">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-12 flex-grow">
+    <div class="mb-8">
+      <h1 class="text-3xl font-bold text-emerald-950 mb-2">Photographs Gallery</h1>
+      <p class="text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curated photographs organized by category.</p>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="flex flex-wrap gap-2 mb-8">
+      <button onclick="filterItems('photo-card', 'all')" class="btn btn-sm bg-emerald-900 text-white hover:bg-emerald-950">All</button>
+      <button onclick="filterItems('photo-card', 'events')" class="btn btn-sm btn-outline">Events</button>
+      <button onclick="filterItems('photo-card', 'locations')" class="btn btn-sm btn-outline">Locations</button>
+      <button onclick="filterItems('photo-card', 'themes')" class="btn btn-sm btn-outline">Themes</button>
+    </div>
+
+    <!-- Photo Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Photo 1 -->
+      <figure class="photo-card card bg-base-100 shadow border border-base-200 overflow-hidden" data-category="events">
+        <img src="https://placehold.co/800x500/292524/ffffff?text=Event+Photo+1" alt="Historical event photograph" class="w-full h-56 object-cover">
+        <figcaption class="card-body p-4">
+          <span class="badge badge-outline text-xs">Events</span>
+          <h2 class="font-semibold text-emerald-950 mt-1">Photo Caption One</h2>
+          <div class="card-actions justify-between items-center mt-2">
+            <button class="btn btn-xs bg-emerald-900 text-white" onclick="openPhotoModal('https://placehold.co/1200x750/292524/ffffff?text=Event+Photo+1', 'Photo Caption One')">Zoom View</button>
+            <a href="https://placehold.co/1200x750/292524/ffffff?text=Event+Photo+1" download class="btn btn-xs btn-outline">Download</a>
+          </div>
+        </figcaption>
+      </figure>
+
+      <!-- Photo 2 -->
+      <figure class="photo-card card bg-base-100 shadow border border-base-200 overflow-hidden" data-category="locations">
+        <img src="https://placehold.co/800x500/1c1917/ffffff?text=Location+Photo+2" alt="Historical location photograph" class="w-full h-56 object-cover">
+        <figcaption class="card-body p-4">
+          <span class="badge badge-outline text-xs">Locations</span>
+          <h2 class="font-semibold text-emerald-950 mt-1">Photo Caption Two</h2>
+          <div class="card-actions justify-between items-center mt-2">
+            <button class="btn btn-xs bg-emerald-900 text-white" onclick="openPhotoModal('https://placehold.co/1200x750/1c1917/ffffff?text=Location+Photo+2', 'Photo Caption Two')">Zoom View</button>
+            <a href="https://placehold.co/1200x750/1c1917/ffffff?text=Location+Photo+2" download class="btn btn-xs btn-outline">Download</a>
+          </div>
+        </figcaption>
+      </figure>
+
+      <!-- Photo 3 -->
+      <figure class="photo-card card bg-base-100 shadow border border-base-200 overflow-hidden" data-category="themes">
+        <img src="https://placehold.co/800x500/44403c/ffffff?text=Theme+Photo+3" alt="Historical theme photograph" class="w-full h-56 object-cover">
+        <figcaption class="card-body p-4">
+          <span class="badge badge-outline text-xs">Themes</span>
+          <h2 class="font-semibold text-emerald-950 mt-1">Photo Caption Three</h2>
+          <div class="card-actions justify-between items-center mt-2">
+            <button class="btn btn-xs bg-emerald-900 text-white" onclick="openPhotoModal('https://placehold.co/1200x750/44403c/ffffff?text=Theme+Photo+3', 'Photo Caption Three')">Zoom View</button>
+            <a href="https://placehold.co/1200x750/44403c/ffffff?text=Theme+Photo+3" download class="btn btn-xs btn-outline">Download</a>
+          </div>
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <!-- Built-in DaisyUI Modal for Zoom View -->
+    <dialog id="photo_modal" class="modal">
+      <div class="modal-box max-w-4xl">
+        <h3 id="modal_photo_title" class="font-bold text-lg text-emerald-950 mb-3">Photo Preview</h3>
+        <div class="overflow-auto max-h-[65vh] border rounded bg-base-200">
+          <img id="modal_photo_img" src="" alt="Enlarged view" class="w-full transition-transform duration-200">
+        </div>
+        <div class="modal-action flex justify-between items-center">
+          <button type="button" onclick="toggleZoom()" class="btn btn-sm btn-outline">Toggle Zoom</button>
+          <div class="flex gap-2">
+            <a id="modal_download_btn" href="" download class="btn btn-sm bg-emerald-900 text-white">Download</a>
+            <form method="dialog">
+              <button class="btn btn-sm">Close</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-emerald-950 text-gray-200 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div>
+        <h3 class="font-bold text-lg text-white mb-2">Liberation War Archive</h3>
+        <p class="text-sm text-gray-300">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg text-white mb-2">Quick Links</h3>
+        <ul class="space-y-1 text-sm">
+          <li><a href="documents.html" class="hover:underline">Historical Documents</a></li>
+          <li><a href="interviews.html" class="hover:underline">Recorded Interviews</a></li>
+          <li><a href="gallery.html" class="hover:underline">Photo Gallery</a></li>
+          <li><a href="contact.html" class="hover:underline">Submit Materials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg text-white mb-2">Archive Office</h3>
+        <p class="text-sm text-gray-300">Dhaka, Bangladesh</p>
+        <p class="text-sm text-gray-300">Email: archive@example.org</p>
+        <p class="text-sm text-gray-300">Phone: +880 1700-000000</p>
+      </div>
+    </div>
+    <div class="border-t border-emerald-900 py-4 text-center text-xs text-gray-400">
+      <p>Copyright 2026 Liberation War Archive. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
